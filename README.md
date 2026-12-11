@@ -75,3 +75,4 @@ En cumplimiento del marco legal de **Derecho de Cita y Uso Legítimo para Fines 
 * **Texto y Contenidos Académicos:** Desarrollados bajo licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es) (Atribución-NoComercial-CompartirIgual).
 * **Software:** TimelineJS3 (Knight Lab) distribuido bajo Licencia Mozilla Public License v2.0.
 * **Marcas registradas:** Los nombres de marcas comerciales (*LaserDisc*, *DiscoVision*, *Magnavision*, *SelectaVision*, *Pioneer*, *Philips*, *Criterion Collection*, *HyperCard*) pertenecen a sus respectivos titulares y son utilizados exclusivamente con fines analíticos y divulgativos.
+* **Beta tester**: MF0493
